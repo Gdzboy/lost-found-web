@@ -1,0 +1,12 @@
+body { font-family: 'Trebuchet MS', sans-serif; background: #dfe7e4; color: #17302b; max-width: 44rem; margin: auto; padding: 1rem; }
+form, nav { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1rem; }
+input, select, button { font: inherit; padding: .5rem; border: 1px solid #17302b; border-radius: 4px; }
+input { flex: 1 1 10rem; }
+button { background: #17302b; color: #fff; cursor: pointer; }
+ul { list-style: none; padding: 0; }
+/* находки оформлены как багажные бирки */
+li { background: #f6d77a; padding: .75rem 1rem .75rem 2.5rem; margin-bottom: .75rem; clip-path: polygon(1.5rem 0, 100% 0, 100% 100%, 1.5rem 100%, 0 50%); overflow-wrap: anywhere; }
+li.returned { background: #fff; }
+li button { margin-right: .5rem; }
+h2 { font-size: 1.15rem; margin: 0; }
+#message { color: #a11d1d; }

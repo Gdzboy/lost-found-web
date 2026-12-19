@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Бюро находок</title></head>
+<body>
+  <h1>Бюро находок</h1>
+  <form id="connect"><input id="server" aria-label="Адрес сервера" placeholder="localhost:3000" required><button>Подключиться</button></form>
+  <p id="message" role="alert"></p>
+  <form id="item">
+    <input name="title" aria-label="Название" placeholder="Что нашли" maxlength="500" required>
+    <input name="description" aria-label="Описание" placeholder="Приметы" maxlength="500" required>
+    <input name="place" aria-label="Место" placeholder="Где нашли" maxlength="500" required>
+    <button id="submit">Добавить находку</button>
+  </form>
+  <nav><input id="q" type="search" aria-label="Поиск" placeholder="Поиск">
+    <select id="status" aria-label="Статус"><option value="">Все</option><option value="found">Ждут владельца</option><option value="returned">Выданы</option></select></nav>
+  <ul id="list"></ul>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

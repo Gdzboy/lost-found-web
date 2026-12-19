@@ -1,0 +1,3 @@
+{"name":"lost-found-web","version":"1.0.0","type":"module",
+"scripts":{"dev":"vite","build":"tsc && vite build","test":"vitest run","lint":"eslint ."},
+"devDependencies":{"vite":"^6.3.0","vitest":"^3.2.0","typescript":"^5.8.0","eslint":"^9.0.0","@eslint/js":"^9.0.0","typescript-eslint":"^8.30.0"}}
